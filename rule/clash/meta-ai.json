@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain_suffix": [
+        "atmeta.com",
+        "cdninstagram.com",
+        "discoverapp.com",
+        "doh.facebook-dns.com",
+        "ecto1.ai",
+        "ecto1usercontent.com",
+        "exe.xyz",
+        "facebook-hardware.com",
+        "facebook.com",
+        "facebook.net",
+        "facebookvirtualassistant.com",
+        "fb.com",
+        "fbcdn.net",
+        "fbpigeon.com",
+        "fbsbx.com",
+        "fburl.com",
+        "freebasics.com",
+        "giphy.com",
+        "hatch.one",
+        "instagram.com",
+        "internet.org",
+        "link.com",
+        "llama.com",
+        "messenger.com",
+        "meta.ai",
+        "meta.com",
+        "metaaiusercontent.com",
+        "metaaivm.com",
+        "muse.ai",
+        "museai.com",
+        "oculus.com",
+        "oculuscdn.com",
+        "stripe.com",
+        "threads.com",
+        "threads.net",
+        "viewpointsfromfacebook.com",
+        "wa.me",
+        "whatsapp.com",
+        "whatsapp.net",
+        "willow606.com",
+        "workplace.com"
+      ]
+    },
+    {
+      "domain": [
+        "hatch.club",
+        "meta-ohttp-config-prod.fastly-edge.com",
+        "meta-ohttp-relay-dev.fastly-edge.com",
+        "meta-ohttp-relay-prod.fastly-edge.com",
+        "meta.hpke-keys.privacy-gateway.cloudflare.com",
+        "meta.privacy-gateway.cloudflare.com",
+        "privacy-gateway.cloudflare.com",
+        "www.multimango.com"
+      ]
+    }
+  ]
+}
