@@ -34,3 +34,40 @@ DOMAIN-SUFFIX,fbpigeon.com
 DOMAIN-SUFFIX,fb.com
 DOMAIN-SUFFIX,instagram.com
 DOMAIN-SUFFIX,cdninstagram.com
+
+# 云端虚拟机网关备用后缀（客户端允许列表里和 metaaivm.com 并列）
+DOMAIN-SUFFIX,willow606.com
+DOMAIN-SUFFIX,exe.xyz
+DOMAIN-SUFFIX,hatch.one
+DOMAIN-SUFFIX,ecto1.ai
+DOMAIN,hatch.club
+
+# OHTTP / DoH
+DOMAIN,meta-ohttp-relay-dev.fastly-edge.com
+DOMAIN,privacy-gateway.cloudflare.com
+DOMAIN-SUFFIX,doh.facebook-dns.com
+
+# Android 证书锁定名单里有、当前列表没有
+DOMAIN-SUFFIX,workplace.com
+DOMAIN-SUFFIX,oculus.com
+DOMAIN-SUFFIX,oculuscdn.com
+DOMAIN-SUFFIX,facebookvirtualassistant.com
+DOMAIN-SUFFIX,discoverapp.com
+DOMAIN-SUFFIX,freebasics.com
+DOMAIN-SUFFIX,internet.org
+DOMAIN-SUFFIX,viewpointsfromfacebook.com
+DOMAIN-SUFFIX,llama.com
+DOMAIN-SUFFIX,facebook-hardware.com
+
+# 登录和深链
+DOMAIN-SUFFIX,messenger.com
+DOMAIN-SUFFIX,threads.net
+DOMAIN-SUFFIX,threads.com
+DOMAIN-SUFFIX,wa.me
+DOMAIN-SUFFIX,fburl.com
+
+# 客户端会连的第三方
+DOMAIN-SUFFIX,giphy.com
+DOMAIN,www.multimango.com
+DOMAIN-SUFFIX,stripe.com
+DOMAIN-SUFFIX,link.com
