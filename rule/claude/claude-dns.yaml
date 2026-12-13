@@ -1,0 +1,43 @@
+# 仅供 behavior: domain 使用。关键词 datadog、sift 仅保留在分流规则中。
+payload:
+  # 核心域名
+  - +.anthropic.com
+  - +.claude.ai
+  - +.claude.com
+  - +.clau.de
+  - +.claudeusercontent.com
+  - +.claudemcpclient.com
+  - +.claudemcpcontent.com
+
+  # MCP 相关
+  - +.modelcontextprotocol.io
+  - +.modelcontextprotocol.com
+  - +.modelcontextprotocol.net
+  - +.modelcontextprotocol.org
+
+  # CDN / 静态资源 / 更新
+  - servd-anthropic-website.b-cdn.net
+  - anthropic.com.cdn.cloudflare.net
+  - downloads.claude.ai
+  - cdn.growthbook.io
+  - storage.googleapis.com
+
+  # 认证 / 内容
+  - anthropic.auth0.com
+  - anthropic-com.ghost.io
+
+  # 监控和遥测
+  - +.sentry.io
+  - +.statsigapi.net
+  - browser-intake-us5-datadoghq.com
+
+  # 客服 / 第三方
+  - +.intercom.io
+  - +.intercomcdn.com
+  - cdn.usefathom.com
+
+  # 边缘域名（可选）
+  - +.claude.app
+  - +.claude.dev
+  - +.claudepages.dev
+  - +.claudestudio.com
